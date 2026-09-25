@@ -1,16 +1,17 @@
-## Hi there 👋
+# Engineering Simulation & Optimisation for R&D
 
-<!--
-**dgh19981102-max/DGH19981102-MAX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MATLAB / Simulink / COMSOL · multibody dynamics · multi-objective optimisation · metaheuristics
 
-Here are some ideas to get you started:
+I build and validate simulation models from published literature and engineering specs,
+with fully documented derivations and runnable source code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+### Helical Gear Geometry — NSGA-II Multi-Objective Optimisation
+![Helical gear NSGA-II](Helical_Gear_NSGA-II.png)
+
+### CVT Chain Drive — Multibody vs. Continuum Cross-Validation
+![CVT chain drive](CVT_Chain_Drive.png)
+
+### Pickup-and-Delivery Routing — Four-Algorithm Benchmark
+![Pickup and delivery routing](Pickup%26Delivery_Routing.png)
