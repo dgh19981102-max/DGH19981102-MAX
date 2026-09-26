@@ -1,17 +1,20 @@
-# Engineering Simulation & Optimisation for R&D
+### Engineering simulation & optimisation
 
-MATLAB / Simulink / COMSOL · multibody dynamics · multi-objective optimisation · metaheuristics
+MATLAB / Simulink / COMSOL. I build and validate models for mechanical
+design, multibody dynamics, fluid and thermal problems, and constrained
+optimisation — and document the derivations so the results can be checked.
 
-I build and validate simulation models from published literature and engineering specs,
-with fully documented derivations and runnable source code.
+<p>
+  <img src="Helical_Gear_NSGA-II.png" alt="Helical gear NSGA-II Pareto front" width="260">
+  <img src="CVT_Chain_Drive.png" alt="CVT chain drive model comparison" width="260">
+  <img src="Pickup%26Delivery_Routing.png" alt="Pickup and delivery routing convergence" width="260">
+</p>
 
-## Selected work
+**Selected work** → [engineering-simulation-portfolio](https://github.com/dgh19981102-max/engineering-simulation-portfolio)
 
-### Helical Gear Geometry — NSGA-II Multi-Objective Optimisation
-![Helical gear NSGA-II](Helical_Gear_NSGA-II.png)
+- Gear and drivetrain geometry optimisation (NSGA-II, MOPSO)
+- Multibody dynamics with contact and friction
+- CFD and multiphysics (COMSOL)
+- Routing, scheduling and other constrained combinatorial problems
 
-### CVT Chain Drive — Multibody vs. Continuum Cross-Validation
-![CVT chain drive](CVT_Chain_Drive.png)
-
-### Pickup-and-Delivery Routing — Four-Algorithm Benchmark
-![Pickup and delivery routing](Pickup%26Delivery_Routing.png)
+Available for freelance work.
